@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEHA AID | Restoring Health in Yemen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --dark-green: #042b1a;
+            --light-green: #9ee3a7;
+            --accent-green: #4caf50;
+        }
+        body { font-family: 'Inter', sans-serif; background-color: #f9fafb; color: var(--dark-green); }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+        .bg-dark-green { background-color: var(--dark-green); }
+        .text-light-green { color: var(--light-green); }
+        .btn-primary { background-color: var(--light-green); color: var(--dark-green); font-weight: 600; padding: 12px 24px; border-radius: 8px; transition: 0.3s; }
+        .btn-primary:hover { background-color: white; transform: translateY(-2px); }
+        .nav-link { color: white; transition: 0.3s; }
+        .nav-link:hover { color: var(--light-green); }
+        .card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="bg-dark-green p-4 sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <img src="image1.png" alt="Logo" class="h-12 w-12 rounded-full"> <!-- IMAGE 1 -->
+                <span class="text-white font-bold text-xl tracking-widest">SEHA AID</span>
+            </div>
+            <div class="hidden md:flex gap-8 items-center">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#programs" class="nav-link">Programs</a>
+                <a href="#merch" class="nav-link">Merch</a>
+                <a href="#volunteer" class="nav-link">Volunteer</a>
+                <a href="https://www.zeffy.com/en-US/donation-form/donate-to-help-save-lives-7" target="_blank" class="btn-primary">Donate Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section / Home Page -->
+    <header id="home" class="bg-dark-green text-white py-20 px-4 text-center">
+        <div class="container mx-auto">
+            <img src="image1.png" alt="SEHA AID Logo" class="mx-auto mb-8 w-48 h-48"> <!-- IMAGE 1 -->
+            <h1 class="text-5xl md:text-7xl mb-4">Restoring Health</h1>
+            <p class="text-xl md:text-2xl text-light-green mb-8 italic">Health, Healing, & Hope for Yemen 🌱</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://www.zeffy.com/en-US/donation-form/donate-to-help-save-lives-7" class="btn-primary text-lg px-10">Save a Life Today</a>
+                <a href="#about" class="border border-white text-white px-10 py-3 rounded-md hover:bg-white hover:text-black transition">Our Mission</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Us / Pillars Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl mb-12">Our Pillars</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Pillars derived from Image 2, 3, 5 -->
+                <div class="card p-8 border-t-4 border-green-800">
+                    <h3 class="text-2xl mb-4">HEALTH</h3>
+                    <p class="text-gray-600">Focusing on providing access to essential healthcare, medical resources, and preventative education to strengthen the well-being of communities in Yemen.</p>
+                </div>
+                <div class="card p-8 border-t-4 border-green-800">
+                    <h3 class="text-2xl mb-4">HOPE</h3>
+                    <p class="text-gray-600">Combining care with compassion to inspire resilience, giving individuals and families in Yemen the belief that a healthier future is possible.</p>
+                </div>
+                <div class="card p-8 border-t-4 border-green-800">
+                    <h3 class="text-2xl mb-4">HEALING</h3>
+                    <p class="text-gray-600">Beyond treatment, we work to address physical and emotional recovery of those affected by illness and hardship.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Did You Know? / Stats -->
+    <section class="bg-dark-green text-white py-16">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <img src="image6.png" alt="Yemen Healthcare Stats" class="rounded-lg shadow-2xl"> <!-- IMAGE 6 -->
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-4xl mb-6 serif">Did You Know?</h2>
+                <p class="text-xl leading-relaxed text-light-green">
+                    Nearly 46% of all health facilities in Yemen are only partially functioning or completely out of service. This means millions of Yemenis are left without access to basic healthcare.
+                </p>
+                <p class="mt-4 opacity-70">— World Health Organization (WHO), 2024</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs / Work Done -->
+    <section id="programs" class="py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl text-center mb-16">Our Impact in Yemen</h2>
+            
+            <!-- Mission 1: Al Salam Hospital -->
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-24">
+                <div>
+                    <img src="image7.png" alt="Al-Salam Hospital" class="rounded-xl shadow-lg mb-4 w-full"> <!-- IMAGE 7 -->
+                    <p class="text-sm italic text-gray-500 text-center">Our First Mission: Al-Salam Hospital, Dhale Yemen</p>
+                </div>
+                <div>
+                    <h3 class="text-3xl mb-4">Restoring Health, One Hospital at a Time</h3>
+                    <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                        Where resources are scarce, every donation becomes hope. Our first mission at Al-Salam Hospital is just the beginning. 🏥
+                        <br><br>
+                        <strong>The CBC Machine Impact:</strong> One CBC machine, hundreds of patients served. Helping doctors detect anemia, infections, blood disorders, and cancers so patients receive life-saving care in time. ⚕️
+                    </p>
+                </div>
+            </div>
+
+            <!-- Charity Basketball -->
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-24 flex-row-reverse">
+                <div class="md:order-2">
+                    <img src="image8.png" alt="Basketball Tournament" class="rounded-xl shadow-lg w-full"> <!-- IMAGE 8 -->
+                </div>
+                <div class="md:order-1">
+                    <h3 class="text-3xl mb-4">Seha Aid x YSA Chapters | Charity Basketball Game 🏀</h3>
+                    <p class="text-lg text-gray-700 leading-relaxed mb-4">
+                        Thank you to everyone who came out to support this meaningful event. With the help of our community players, sponsors, and volunteers we were able to raise <strong>$6,500</strong> for this cause.
+                    </p>
+                    <p class="text-green-800 font-bold italic text-xl">May Allah reward every effort and place barakah in all that was given.</p>
+                </div>
+            </div>
+
+            <!-- Awareness Night -->
+            <div class="text-center">
+                <h3 class="text-3xl mb-8">Healing Humanity Awareness Night</h3>
+                <img src="image9.png" alt="Awareness Night" class="mx-auto rounded-xl shadow-lg max-w-4xl w-full"> <!-- IMAGE 9 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Merch Page (Coming Soon) -->
+    <section id="merch" class="py-20 bg-gray-100 text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl mb-4">SEHA AID Merch</h2>
+            <div class="p-20 border-4 border-dashed border-gray-300 rounded-xl bg-white">
+                <p class="text-5xl font-bold text-gray-300 uppercase tracking-tighter">Coming Soon</p>
+                <p class="mt-4 text-gray-500">Wear the cause. Support the healing. Stay tuned for our first drop.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteering Page (Coming Soon) -->
+    <section id="volunteer" class="py-20 bg-dark-green text-white text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl mb-4">Join Our Team</h2>
+            <div class="p-20 bg-opacity-10 bg-white rounded-xl">
+                <p class="text-4xl font-bold text-light-green mb-4">COMING SOON</p>
+                <p class="text-xl mb-8">We are building a network of passionate individuals to help us restore health in Yemen.</p>
+                <a href="#" class="btn-primary opacity-50 cursor-not-allowed">Volunteering Form (Link Coming Soon)</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Checkout Page Placeholder -->
+    <div id="checkout" class="hidden fixed inset-0 bg-white z-[100] p-10">
+        <button onclick="document.getElementById('checkout').classList.add('hidden')" class="text-2xl mb-10">&larr; Back</button>
+        <h1 class="text-4xl mb-10">Checkout</h1>
+        <p class="text-xl">Your cart is currently empty. Merch is coming soon!</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark-green text-white py-12 border-t border-green-900">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <h2 class="text-2xl font-bold mb-2">SEHA AID</h2>
+                <p class="opacity-70">Restoring Health, Spreading Awareness, Bringing Hope.</p>
+            </div>
+            <div class="flex gap-6">
+                <a href="https://www.instagram.com/seha.aid/" target="_blank" class="hover:text-light-green transition">
+                    Instagram 📸
+                </a>
+                <a href="mailto:info@sehaaid.org" class="hover:text-light-green transition">Contact Us</a>
+            </div>
+            <p class="text-sm opacity-50">&copy; 2024 SEHA AID. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
